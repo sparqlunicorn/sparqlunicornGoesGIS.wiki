@@ -4,14 +4,10 @@
 
 **The necessary python libs can be found here: https://github.com/sparqlunicorn/unicornQGISdepInstaller.** 
 
-These SPARQL endpoints are implemented: Wikidata, Ordnance Survey UK, Linked Geodata (OSM), Nomisma, Kerameikos, DBpedia and GeoNames.
-
 * qgisMinimumVersion=3.0
-* version=0.8
+* current version=0.9
 * author=SPARQL Unicorn, Florian Thiery, Timo Homburg
 * email=qgisplugin@sparqlunicorn.link
-
-* You have to install [`the used dependencies`](https://github.com/sparqlunicorn/unicornQGISdepInstaller) first.
 
 ## QGIS Plugin
 
