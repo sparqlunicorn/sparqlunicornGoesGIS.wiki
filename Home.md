@@ -11,7 +11,7 @@
 
 ## QGIS Plugin
 
-This Plugin is listed under die experimentail QGIS Pluigins:
+This Plugin is listed under die experimental QGIS Pluigins:
 
 * https://plugins.qgis.org/plugins/sparqlunicorn/
 
