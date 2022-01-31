@@ -1,0 +1,39 @@
+Several kinds of RDF resources can be used with the SPARQLing Unicorn QGIS plugin. This page lists how to access different RDF resources.
+
+# Importing Resources
+
+## Autodetection
+
+Irrespective of the RDF resource, the plugin will attempt an autoconfiguration of the following elements in the knowledge graph:
+
+### Detection of geometry vocabularies
+
+The SPARQLing Unicorn QGIS plugin can currently detect the following vocabularies being used in a SPARQL endpoint:
+
+* [GeoSPARQL 1.0 and 1.1](https://www.ogc.org/standards/geosparql) vocabulary with [Well-Known Text (WKT)](https://www.ogc.org/standards/sfa), GeoJSON, GML literals
+* [Schema.org](https://schema.org) geo vocabulary with lat/lon properties
+* [W3C Geo vocabulary](https://www.w3.org/2005/Incubator/geo/XGR-geo/) with lat/lon properties
+
+### Detection of namespaces
+
+The SPARQLing Unicorn QGIS plugin tries to detect namespaces of the respective knowledge graph using the following three queries:
+
+
+## SPARQL Endpoints
+For SPARQL endpoints, in addition to the previously mentioned detection of graph structures, test queries evaluate:
+* GeoSPARQL compatibility of the SPARQL endpoint
+* SPARQL 1.1 compatibility
+
+
+## Local RDF Files
+The SPARQLing Unicorn QGIS plugin uses RDFLib for the processing of local RDF files. Hence, the query capabilities of local files mimic those of RDFLib.
+At the time of writing 
+
+## RDF resources shared as URIs
+The SPARQLing Unicorn QGIS plugin uses RDFLib for the processing of resources shared as URIs. Hence, the query capabilities of local files mimic those of RDFLib.
+
+## Solid Pods
+Support for Solid pods might be added in the future and depends on the implementation of a link resolver
+
+# Exporting Resources
+
