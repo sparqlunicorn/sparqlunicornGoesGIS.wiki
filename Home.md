@@ -1,8 +1,8 @@
 # SPARQLing Unicorn QGIS Plugin
 
-**This plugin adds a GeoJSON layer from SPARQL enpoint queries.**
+**This plugin adds a GeoJSON layer from SPARQL endpoint queries.**
 
-**The necessary python libs can be found here: https://github.com/sparqlunicorn/unicornQGISdepInstaller.** 
+**The necessary python libs are bundled with the plugin. ** 
 
 * qgisMinimumVersion=3.0
 * current version=0.9
