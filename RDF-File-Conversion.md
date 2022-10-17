@@ -17,6 +17,6 @@ ex:myplace geo:hasGeometry ex:myplace_geom .
 ex:myplace_geom geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/31467> POINT(5540795.522,3448188.065)"^^geo:wktLiteral .
 `
 
-Instances in the graph might for example be converted to the Gauss Krüger Zone 3 coordinate reference system, as shown above.
+Instances in the graph might, for example, be converted to the Gauss Krüger Zone 3 coordinate reference system, as shown above.
 
 ### Conversion of Literal types
