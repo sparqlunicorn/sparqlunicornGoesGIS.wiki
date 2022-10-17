@@ -11,7 +11,7 @@ The autodetection dialog of the SPARQLing Unicorn QGIS plugin allows the detecti
 
 ![image](https://user-images.githubusercontent.com/5874375/196262814-3e6405ac-106c-4cc9-84ec-5553616bd5c0.png)
 
-To add a new resource, choose the resource type, add a name and its URL, file path, and if necessary, credentials if the file or SPARQL endpoint is behind an HTTP-authenticated server.
+To add a new resource, choose the resource type, add a name and its URL or file path, and if necessary, credentials if the file or SPARQL endpoint is behind an HTTP-authenticated server.
 
 Irrespective of the RDF resource, the plugin will attempt an autoconfiguration of the following elements in the knowledge graph:
 
