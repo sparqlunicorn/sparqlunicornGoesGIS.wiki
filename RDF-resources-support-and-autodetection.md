@@ -18,6 +18,13 @@ The SPARQLing Unicorn QGIS plugin can currently detect the following vocabularie
 
 The SPARQLing Unicorn QGIS plugin tries to detect namespaces of the respective knowledge graph using the following three queries:
 
+`SELECT DISTINCT ?ns WHERE { ?s ?p ?o . BIND(replace(str(?s), \"(#|/)[^#/]*$\", \"$1\" ) AS ?ns )} LIMIT 10`
+
+`SELECT DISTINCT ?ns WHERE { ?s ?p ?o . BIND(replace(str(?p), \"(#|/)[^#/]*$\", \"$1\" ) AS ?ns )} LIMIT 10`
+
+`SELECT DISTINCT ?ns WHERE { ?s ?p ?o . BIND(replace(str(?o), \"(#|/)[^#/]*$\", \"$1\" ) AS ?ns )} LIMIT 10`
+
+That is, up to ten distinct namespaces for resources in the subject, predicate, and object position are attempted to be detected. If a prefix is known by [prefix.cc](https://prefix.cc), the prefix will be registered in the automatically generated endpoint configuration.
 
 ## SPARQL Endpoints
 For SPARQL endpoints, in addition to the previously mentioned detection of graph structures, test queries evaluate:
