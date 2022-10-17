@@ -4,6 +4,15 @@ Several kinds of RDF resources can be used with the SPARQLing Unicorn QGIS plugi
 
 ## Autodetection
 
+The autodetection dialog of the SPARQLing Unicorn QGIS plugin allows the detection of RDF contents in:
+* SPARQL endpoints
+* RDF files
+* RDF files accessible on the internet using a URI
+
+![image](https://user-images.githubusercontent.com/5874375/196262814-3e6405ac-106c-4cc9-84ec-5553616bd5c0.png)
+
+To add a new resource, choose the resource type, add a name and its URL, file path, and if necessary, credentials if the file or SPARQL endpoint is behind an HTTP-authenticated server.
+
 Irrespective of the RDF resource, the plugin will attempt an autoconfiguration of the following elements in the knowledge graph:
 
 ### Detection of geometry vocabularies
@@ -26,7 +35,7 @@ The SPARQLing Unicorn QGIS plugin tries to detect namespaces of the respective k
 
 That is, up to ten distinct namespaces for resources in the subject, predicate, and object position are attempted to be detected. If a prefix is known by [prefix.cc](https://prefix.cc), the prefix will be registered in the automatically generated endpoint configuration.
 
-Depending on the implementation of the triple store, the execution of these queries may be resourceintensive. Therefore, their execution is optional.
+Depending on the implementation of the triple store, the execution of these queries may be resource-intensive. Therefore, their execution is optional.
 
 ## SPARQL Endpoints
 For SPARQL endpoints, in addition to the previously mentioned detection of graph structures, test queries evaluate:
@@ -42,7 +51,7 @@ At the time of writing
 The SPARQLing Unicorn QGIS plugin uses RDFLib for the processing of resources shared as URIs. Hence, the query capabilities of local files mimic those of RDFLib.
 
 ## Solid Pods
-Support for Solid pods might be added in the future and depends on the implementation of a link resolver
+Support for Solid pods might be added in the future and depends on the implementation of a link resolver.
 
 # Exporting Resources
 
