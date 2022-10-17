@@ -26,6 +26,8 @@ The SPARQLing Unicorn QGIS plugin tries to detect namespaces of the respective k
 
 That is, up to ten distinct namespaces for resources in the subject, predicate, and object position are attempted to be detected. If a prefix is known by [prefix.cc](https://prefix.cc), the prefix will be registered in the automatically generated endpoint configuration.
 
+Depending on the implementation of the triple store, the execution of these queries may be resourceintensive. Therefore, their execution is optional.
+
 ## SPARQL Endpoints
 For SPARQL endpoints, in addition to the previously mentioned detection of graph structures, test queries evaluate:
 * GeoSPARQL compatibility of the SPARQL endpoint
