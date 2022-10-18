@@ -21,3 +21,13 @@ ex:myplace_geom geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/31467> POINT(5
 For example, the graph's instances might be converted to the [Gauss Krüger Zone 3 coordinate reference system](https://epsg.io/31467), as shown above.
 
 ### Conversion of Literal types
+
+Sometimes, geometry literals of only a particular type are available in the given knowledge graph, for example, in WKT. Maybe, only one literal type was considered when creating the knowledge graph, or maybe other reasons of practicality led to only one literal type being saved.
+
+In this case, one might:
+* Replace the given literal type with another literal type (e.g., replace WKT Literals with GeoJSON literals)
+* Add another literal type representation to the knowledge graph (e.g., add an additional GeoJSON representation to a given WKT representation)
+
+The advantage of saving many literal types with the same content is the ease of usage for the end consumer. No conversions of data formats are necessary if the end consumer can access the data in their preferred format directly from the knowledge graph.
+
+The SPARQLing Unicorn QGIS plugin allows these kinds of conversions on given RDF files.
