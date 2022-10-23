@@ -26,8 +26,12 @@ If this namespace is not general enough, it can be edited, e.g., shortened.
 Next, we choose an export path where the HTML is generated and press "Create Documentation".
 The documentation for the chosen RDF dataset will be created in HTML.
 In the limes use case, we have more RDF files of the same type, that is, RDF files exposing more data under the same namespace http://lod.squirrel.link/data/limes .
+
 They can be rendered in HTML in the same way, but if the same output path is chosen, the results of the HTML exports will be merged, and single navigation out of all results will be generated.
+
 The result of the Limes example can be viewed here: https://research-squirrel-engineers.github.io/limes/
+
 Each link on this page will point to the result of the individual RDF conversion. 
 However, all HTML pages are integrated so that one can navigate between all Limes datasets in HTML.
 
+All resources in HTML are self-contained, that is, they will work out of the box, even on a local PC, without web hosting. Some non-essential functionality needs the HTML data to be hosted on a webspace, for example, a GitHub page of a GitHub repository.
