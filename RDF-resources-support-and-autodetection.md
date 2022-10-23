@@ -44,14 +44,21 @@ For SPARQL endpoints, in addition to the previously mentioned detection of graph
 
 
 ## Local RDF Files
-The SPARQLing Unicorn QGIS plugin uses RDFLib for the processing of local RDF files. Hence, the query capabilities of local files mimic those of RDFLib.
-At the time of writing 
+The SPARQLing Unicorn QGIS plugin uses RDFLib to process local RDF files. Hence, the query capabilities of local files mimic those of RDFLib.
+It is possible to load one RDF file or a list of RDF files, which can be selected from a QGIS file widget.
+If many RDF files are selected, the combined graph of all RDF files will be accessible in the SPARQL Unicorn QGIS plugin.
+As for writing these lines, the plugin cannot cache parsed RDF files until a restart of QGIS.
+The files need to be added again when the plugin is restarted.
 
 ## RDF resources shared as URIs
-The SPARQLing Unicorn QGIS plugin uses RDFLib for the processing of resources shared as URIs. Hence, the query capabilities of local files mimic those of RDFLib.
+The SPARQLing Unicorn QGIS plugin uses RDFLib to process resources shared as URIs. Hence, the query capabilities of local files mimic those of RDFLib.
 
 ## Solid Pods
 Support for Solid pods might be added in the future and depends on the implementation of a link resolver.
 
 # Exporting Resources
 
+RDF resources can be exported in any format that is supported by RDFLib, but at least in the following formats:
+* TTL
+* RDF/XML
+* NTriples
