@@ -20,6 +20,8 @@ ex:myplace_geom geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/31467> POINT(5
 
 For example, the graph's instances might be converted to the [Gauss Krüger Zone 3 coordinate reference system](https://epsg.io/31467), as shown above.
 
+![image](https://user-images.githubusercontent.com/5874375/201705268-4b385a90-dd7b-45cb-b279-7115c55b7243.png)
+
 ### Conversion of Literal types
 
 Sometimes, geometry literals of only a particular type are available in the given knowledge graph, for example, in WKT. Maybe, only one literal type was considered when creating the knowledge graph, or maybe other reasons of practicality led to only one literal type being saved.
