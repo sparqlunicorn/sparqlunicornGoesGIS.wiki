@@ -31,6 +31,8 @@ They can be rendered in HTML in the same way, but if the same output path is cho
 
 The result of the Limes example can be viewed here: https://research-squirrel-engineers.github.io/limes/
 
+![image](https://user-images.githubusercontent.com/5874375/201691586-7d4a3556-0580-41ae-8362-da1e6e0c116c.png)
+
 Each link on this page will point to the result of the individual RDF conversion. 
 However, all HTML pages are integrated so that one can navigate between all Limes datasets in HTML.
 
