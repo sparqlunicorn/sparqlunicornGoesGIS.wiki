@@ -54,7 +54,7 @@ All resources in HTML are self-contained, that is, they will work out of the box
 On the example of one item of Limes Noricum [Burgus Waldsee-Nordhang](https://research-squirrel-engineers.github.io/limes/noricum/a41296e5-fca2-4ce3-843e-a17871a5d85b/index.html), the data structure of this application example is shown as follows:
 * Index Page of the Limes Noricum dataset: https://research-squirrel-engineers.github.io/limes/noricum/index.html
 * All data contained by the Limes Noricum dataset (ready to be loaded in the SPARQLing Unicorn QGIS Plugin) https://research-squirrel-engineers.github.io/limes/noricum/index.ttl
-* One instance Burgus Waldsee-Nordhang https://research-squirrel-engineers.github.io/limes/noricum/a41296e5-fca2-4ce3-843e-a17871a5d85b/index.html
+* Burgus Waldsee-Nordhang as HTML: https://research-squirrel-engineers.github.io/limes/noricum/a41296e5-fca2-4ce3-843e-a17871a5d85b/index.html
 * Burgus Waldsee-Nordhang as TTL: https://research-squirrel-engineers.github.io/limes/noricum/a41296e5-fca2-4ce3-843e-a17871a5d85b/index.ttl
 * Burgus Waldsee-Nordhang as JSON: https://research-squirrel-engineers.github.io/limes/noricum/a41296e5-fca2-4ce3-843e-a17871a5d85b/index.json
 
