@@ -7,7 +7,7 @@ We use the AtlantGIS triple store data (https://github.com/kacebe/AtlantGIS/blob
 The Geoconcepts tab shows the result of classes that are known to have at least one instance with a geometry representation attached.
 ![image](https://user-images.githubusercontent.com/5874375/196824829-339ddaea-ed6e-4686-9405-566f0efffefb.png)
 
-One double-clicking any entry in the GeoConcepts tab, a layer of all instances that are associated with geometry will be loaded into QGIS.
+Double-clicking any entry in the GeoConcepts tab will load a layer of all geometry instances associated with geometry into QGIS.
 If a coordinate reference system is defined in the knowledge graph, it will be set as the coordinate reference system of the layer.
 
 ![image](https://user-images.githubusercontent.com/5874375/196825070-12ba3378-b389-4df2-8692-3e4aa0d939a1.png)
