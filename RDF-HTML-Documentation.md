@@ -4,14 +4,14 @@ The documentation is meant to represent data saved in an RDF file and is not to 
 
 A better equivalent is an ontology browser such as the abandoned [pubby](https://github.com/cygri/pubby) project or one of its successors [GeoPubby](https://github.com/i3mainz/geopubby), which resolved URIs hosted in a SPARQL endpoint to HTML pages.
 
-### Rendering Process
+## Rendering Process
 For a given namespace to be rendered in HTML, the SPARQLing Unicorn plugin analyzes the RDF file, creates a list of [owl:NamedIndividual](http://www.w3.org/2002/07/owl#NamedIndividual) to be rendered and creates one HTML page per [owl:NamedIndividual](http://www.w3.org/2002/07/owl#NamedIndividual) relative to the given namespace URI.
 The plugin checks the individuals for specific properties and literal values, which prompt a slightly different HTML rendering result:
 * Geoliterals supported by the SPARQLing Unicorn QGIS plugin: Results in an HTML page with a leaflet map view
 * Image Formats (PNG, JPG, GIF, BMP): Results in an HTML page with images listed on top, if necessary in a slideshow
 * Label properties and comment properties supported by the SPARQLing Unicorn QGIS plugin: Become titles of the HTML page
 
-#### Data exports
+### Data exports
 
 The data export is not limited to HTML pages only. For each so-rendered [owl:NamedIndividual](http://www.w3.org/2002/07/owl#NamedIndividual), the following files are created:
 * The HTML file
@@ -20,7 +20,7 @@ The data export is not limited to HTML pages only. For each so-rendered [owl:Nam
 
 In addition, if not hindered by webspace constraints, a TTL file per directory, including the data of all underlying directories, is created.
 
-### Application Example
+## Application Example
 Suppose we would like to create an HTML documentation of an RDF dataset that includes a set of point coordinates of parts of the ancient Roman border Limes from the following sources: 
 https://github.com/Research-Squirrel-Engineers/limes/tree/main/ttl
 
@@ -28,7 +28,7 @@ https://github.com/Research-Squirrel-Engineers/limes/tree/main/ttl
 
 At first, one RDF file, the Limes Noricum File, is loaded in the SPARQLing Unicorn QGIS Plugin.
 The plugin proposes a list of namespaces that are used throughout the file. 
-Commonly, one of these namespaces will encode the data instances we are interested in rendering in HTML.
+One of these namespaces will commonly encode the data instances we are interested in rendering in HTML.
 In this case, the correct namespace to choose is http://lod.squirrel.link/data/limes 
 If this namespace is not general enough, it can be edited, e.g., shortened.
 
@@ -49,7 +49,7 @@ However, all HTML pages are integrated to navigate between all Limes datasets in
 
 All resources in HTML are self-contained, that is, they will work out of the box, even on a local PC, without web hosting. Some non-essential functionality needs the HTML data to be hosted on a webspace, for example, a GitHub page of a GitHub repository.
 
-#### Data structure
+### Data structure
 
 On the example of one item of Limes Noricum [Burgus Waldsee-Nordhang](https://research-squirrel-engineers.github.io/limes/noricum/a41296e5-fca2-4ce3-843e-a17871a5d85b/index.html), the data structure of this application example is shown as follows:
 * Index Page of the Limes Noricum dataset: https://research-squirrel-engineers.github.io/limes/noricum/index.html
@@ -60,7 +60,7 @@ On the example of one item of Limes Noricum [Burgus Waldsee-Nordhang](https://re
 
 This provision allows data of all instances to be loaded in the SPARQLing Unicorn QGIS plugin, allows JavaScript applications to access JSON data of the instances in question, and renders an HTML visualization with download options of the various data formats for end users.
 
-#### Navigation in HTML
+### Navigation in HTML
 
 The navigation in HTML tries to mimic the SPARQLing Unicorn interface as much as possible. Therefore, it uses the same icon sets and navigation structure.
 
@@ -81,7 +81,7 @@ In addition, the homepage features a full-text search to navigate to a rendered 
 
 ![image](https://user-images.githubusercontent.com/5874375/201700693-5ebfce59-d3c3-4175-ba97-1a24c5aa0f85.png)
 
-#### Features only available using a webspace
+### Features only available using a webspace
 
 If JavaScript is enabled and the HTML page is hosted on a web space, JavaScript can load the rendered JSON files for more information on the individual instances.
 
