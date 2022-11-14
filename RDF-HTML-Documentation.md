@@ -5,11 +5,20 @@ The documentation is meant to represent data saved in an RDF file and is not to 
 A better equivalent is an ontology browser such as the abandoned [pubby](https://github.com/cygri/pubby) project or one of its successors [GeoPubby](https://github.com/i3mainz/geopubby), which resolved URIs hosted in a SPARQL endpoint to HTML pages.
 
 ### Rendering Process
-For a given namespace to be rendered in HTML, the SPARQLing Unicorn plugin analyzes the RDF file, creates a list of owl:NamedIndividual to be rendered and creates one HTML page per owl:NamedIndividual relative to the given namespace URI.
+For a given namespace to be rendered in HTML, the SPARQLing Unicorn plugin analyzes the RDF file, creates a list of [owl:NamedIndividual](http://www.w3.org/2002/07/owl#NamedIndividual) to be rendered and creates one HTML page per [owl:NamedIndividual](http://www.w3.org/2002/07/owl#NamedIndividual) relative to the given namespace URI.
 The plugin checks the individuals for specific properties and literal values, which prompt a slightly different HTML rendering result:
 * Geoliterals supported by the SPARQLing Unicorn QGIS plugin: Results in an HTML page with a leaflet map view
 * Image Formats (PNG, JPG, GIF, BMP): Results in an HTML page with images listed on top, if necessary in a slideshow
 * Label properties and comment properties supported by the SPARQLing Unicorn QGIS plugin: Become titles of the HTML page
+
+#### Data exports
+
+The data export is not limited to HTML pages only. For each so-rendered [owl:NamedIndividual](http://www.w3.org/2002/07/owl#NamedIndividual), the following files are created:
+* The HTML file
+* An equivalent TTL file
+* A JSON file which is used by the homepage's JavaScript for preview data
+
+In addition, if not hindered by webspace constraints, a TTL file per directory, including the data of all underlying directories, is created.
 
 ### Application Example
 Suppose we would like to create an HTML documentation of an RDF dataset that includes a set of point coordinates of parts of the ancient Roman border Limes from the following sources: https://github.com/Research-Squirrel-Engineers/limes/tree/main/ttl
