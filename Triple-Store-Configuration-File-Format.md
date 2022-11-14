@@ -1,6 +1,6 @@
-## Triple Store Configuration File Format
+This section describes the triples store JSON configuration file format used by the SPARQLing Unicorn plugin for configuration purposes.
 
-Apart from the graphical user interface, new triple stores may be added to the plugin by modifying the JSON configuration files as follows:
+If the user interface cannot add a given triple store, a triple store might be added by modifying the triple store configuration JSON manually.
 
 _triplestoreconf.json_: This configuration file is delivered on installing the SPARQL Unicorn QGIS plugin. It is not modified and serves as a backup for a possible reset option.
 
