@@ -59,6 +59,6 @@ Support for Solid pods might be added in the future and depends on the implement
 # Exporting Resources
 
 RDF resources can be exported in any format that is supported by RDFLib, but at least in the following formats:
-* TTL
-* RDF/XML
-* NTriples
+* [TTL](https://www.w3.org/TeamSubmission/turtle/)
+* [RDF/XML](https://www.w3.org/TR/rdf-syntax-grammar/)
+* [NTriples](https://www.w3.org/TR/n-triples/)
