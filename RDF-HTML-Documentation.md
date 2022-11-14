@@ -58,4 +58,36 @@ On the example of one item of Limes Noricum [Burgus Waldsee-Nordhang](https://re
 * Burgus Waldsee-Nordhang as TTL: https://research-squirrel-engineers.github.io/limes/noricum/a41296e5-fca2-4ce3-843e-a17871a5d85b/index.ttl
 * Burgus Waldsee-Nordhang as JSON: https://research-squirrel-engineers.github.io/limes/noricum/a41296e5-fca2-4ce3-843e-a17871a5d85b/index.json
 
-This provision allows data of all instances to be loaded in the SPARQLing Unicorn QGIS plugin, allows JavaScript applications to access JSON data of the instances in question and renders a HTML visualization with download options of the various data formats for end users.
+This provision allows data of all instances to be loaded in the SPARQLing Unicorn QGIS plugin, allows JavaScript applications to access JSON data of the instances in question, and renders an HTML visualization with download options of the various data formats for end users.
+
+#### Navigation in HTML
+
+The navigation in HTML tries to mimic the SPARQLing Unicorn interface as much as possible. Therefore, it uses the same icon sets and navigation structure.
+
+![image](https://user-images.githubusercontent.com/5874375/201698961-9a078b3c-36f3-4814-bf0a-1afde1a3bd72.png)
+
+The class tree allows navigating through all given Concepts in the web browser in JavaScript.
+Its context menu provides the following:
+* URI dereferencing
+* Copying the URI to the clipboard
+* For classes: Show the class relation dialog
+* For classes: Show the data schema dialog
+
+![image](https://user-images.githubusercontent.com/5874375/201699917-ddc9f9bf-fdda-4439-affc-9d812f6e48f8.png)
+
+A double-click navigates the web browser to the chosen class or instance.
+
+In addition, the homepage features a full-text search to navigate to a rendered concept.
+
+![image](https://user-images.githubusercontent.com/5874375/201700693-5ebfce59-d3c3-4175-ba97-1a24c5aa0f85.png)
+
+#### Features only available using a webspace
+
+If JavaScript is enabled and the HTML page is hosted on a web space, JavaScript can load the rendered JSON files for more information on the individual instances.
+
+![image](https://user-images.githubusercontent.com/5874375/201700440-4e5dd1ac-1da7-4551-a114-c1ed3948f863.png)
+
+Hence, the data view of instances only works when the homepage is hosted on a web space.
+
+
+
