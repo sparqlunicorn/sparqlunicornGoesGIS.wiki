@@ -19,7 +19,7 @@ The plugin checks the individuals for specific properties and literal values, wh
 ### Data exports
 
 The data export is not limited to HTML pages only. For each so-rendered [owl:NamedIndividual](http://www.w3.org/2002/07/owl#NamedIndividual), the following files are created:
-* The HTML file
+* The HTML file annotated with RDFa
 * An equivalent TTL file
 * A JSON file that is used by the homepage's JavaScript for preview data
 
