@@ -4,7 +4,7 @@ The SPARQLing Unicorn QGIS plugin can convert RDF files with geocontent to QGIS 
 
 ### Quick conversion to Layers
 
-This conversion method can be accessed using the Convert RDF to Layers dialog.
+This conversion method can be accessed using the Import RDF to Layers dialog.
 
 ![image](https://github.com/user-attachments/assets/c47a810b-b007-446b-90e0-d937add5c774)
 
