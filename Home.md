@@ -2,7 +2,7 @@
 
 **This plugin adds a GeoJSON layer from SPARQL endpoint queries.**
 
-**The necessary python libs are bundled with the plugin. ** 
+**The necessary python libs are bundled with the plugin.** 
 
 * qgisMinimumVersion=3.0
 * current version=0.9
